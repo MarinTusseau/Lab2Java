@@ -1,0 +1,16 @@
+Animal:
+  name: Nyan cat
+  age: 4
+  species: Cat
+Animal:
+  name: Miaou
+  age: 21
+  species: Cat
+Animal:
+  name: Volt
+  age: 3
+  species: Dog
+Animal:
+  name: Chokobon
+  age: 2
+  species: Parrot
